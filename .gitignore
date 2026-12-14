@@ -1,2 +1,9 @@
 AGENTS.md
+/.idea/
+*.iml
+/target/
+/out/
+.env
+.env.*
+application-local.properties
 学生课程项目要求.pdf
