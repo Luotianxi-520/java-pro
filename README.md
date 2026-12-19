@@ -4,7 +4,7 @@ Java EE 轻量级框架应用实战课程个人项目，面向住宿学生和宿
 
 学生报修后，常常需要反复询问有没有人接单、谁在处理、什么时候修好。维修人员也需要区分哪些故障还没人接手、哪些是自己正在处理的任务。本项目计划用一张工单记录从报修到完工的全过程，方便双方查看同一份处理记录。
 
-**当前进度**　阶段 01 立项已完成。本人已确认导入 Gitee，交付核验待确认。阶段 03 的 Web 骨架已通过构建与首页重启检查。三个核心功能均未实现、未验证，详见[需求文档](docs/requirements.md)。
+**当前进度**　立项文档已完成，本人已确认导入 Gitee，交付核验待确认。Web 骨架和阶段 04 的 MySQL 数据读写已通过验证。当前页面只有开发首页，三个核心功能的业务逻辑和页面待实现，详见[需求文档](docs/requirements.md)。
 
 ## 首版核心功能
 
@@ -37,10 +37,10 @@ Java EE 轻量级框架应用实战课程个人项目，面向住宿学生和宿
 | Spring Boot / Spring MVC | 3.5.8 / 6.2.14 |
 | Tomcat | 10.1.49（内嵌） |
 | MySQL / Connector/J | 8.0.46 / 9.5.0 |
-| MyBatis | 阶段 04 引入 |
+| MyBatis / MyBatis Spring Boot Starter | 3.5.19 / 3.0.5 |
 
-Maven 构建可执行 WAR，内嵌 Tomcat 提供 JSP 首页。Web 层使用 `jakarta.servlet.*`。构建、启动与 JDBC 验证步骤见[本地开发与验证](docs/development.md)。
+Maven 构建可执行 WAR，内嵌 Tomcat 提供 JSP 首页。Web 层使用 `jakarta.servlet.*`。在空演示库依次执行 `sql/schema.sql` 和 `sql/demo.sql`，配置演示库账号后运行 Maven 的 `verify`。建库、启动和测试步骤见[本地开发与验证](docs/development.md)。
 
 ## 下一步
 
-使用本地演示账号初始化空库并验证 JDBC，随后按[项目计划书](项目计划书.md)进入阶段 04 的业务表和 MyBatis 工作。首次课程交付仍需本人核对 Gitee 上的提交 hash、两份立项文档和教师访问权限。
+按[项目计划书](项目计划书.md)进入阶段 05，在 Service 中校验角色、归属和输入，用 Spring 事务管理工单与日志写入。首次课程交付仍需本人核对 Gitee 上的提交 hash、两份立项文档和教师访问权限。

@@ -17,7 +17,8 @@ class MySqlConnectionTest {
         credentials.setProperty("user", System.getenv("REPAIR_DB_USER"));
         credentials.setProperty("password", password);
         try (var connection = DriverManager.getConnection(
-                "jdbc:mysql://127.0.0.1:3306/dorm_repair?connectTimeout=5000&socketTimeout=5000",
+                "jdbc:mysql://127.0.0.1:" + System.getenv().getOrDefault("REPAIR_DB_PORT", "3306")
+                        + "/dorm_repair?connectTimeout=5000&socketTimeout=5000",
                 credentials);
              var statement = connection.createStatement();
              var result = statement.executeQuery("SELECT DATABASE(), 1")) {
